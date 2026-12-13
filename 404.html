@@ -3,38 +3,47 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Page not found — Freestone Component Partners</title>
+<title>Page not found | Seite nicht gefunden — Freestone Component Partners</title>
 <meta name="robots" content="noindex, follow" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/css/styles.css?v=2026-08-20" />
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/styles.css?v=f47409cee9" />
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-  .nf{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
-      text-align:center;padding:40px 24px;background:var(--base)}
-  .nf .code{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.28em;
-            text-transform:uppercase;color:var(--ice);margin-bottom:22px}
-  .nf h1{font-size:clamp(2rem,5vw,3.2rem);color:var(--text-d);margin-bottom:16px}
-  .nf p{color:var(--muted-d);max-width:460px;margin-bottom:30px}
-  .nf .hero-cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
-  .nf img{height:64px;width:auto;margin-bottom:40px}
+  .nf{min-height:100vh;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:40px 28px;max-width:var(--maxw);margin:0 auto}
+  .nf .code{font-size:14px;font-weight:600;color:var(--accent);margin-bottom:12px}
+  .nf h1{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:12px}
+  .nf p{color:var(--muted);max-width:460px;margin-bottom:24px}
+  .nf .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .nf>img{height:64px;width:auto;margin-bottom:36px}
+  .nf .cols{display:flex;gap:64px;flex-wrap:wrap}
+  .nf .col{flex:1 1 320px;max-width:460px}
 </style>
 </head>
 <body>
 <section class="nf">
-  <img src="/images/FCP_Logo_white_2026.png" alt="Freestone Component Partners" />
+  <picture><source type="image/webp" srcset="/images/opt/FCP_Logo_FCP-blue_white_2026-200.webp 200w, /images/opt/FCP_Logo_FCP-blue_white_2026-400.webp 400w" sizes="140px"><img src="/images/FCP_Logo_FCP-blue_white_2026.png" alt="Freestone Component Partners" width="2114" height="859" loading="lazy" decoding="async" /></picture>
   <div class="code">Error 404</div>
-  <h1>Page not found</h1>
-  <p>The page you are looking for does not exist or has moved.<br />
-     Diese Seite existiert nicht oder wurde verschoben.</p>
-  <div class="hero-cta">
-    <a href="/" class="btn btn-primary">Home →</a>
-    <a href="/de/" class="btn btn-ghost">Startseite (DE)</a>
-    <a href="/products/" class="btn btn-ghost">Products</a>
+  <div class="cols">
+    <div class="col" lang="en">
+      <h1>Page not found</h1>
+      <p>The page you are looking for does not exist or has moved.</p>
+      <div class="hero-cta">
+        <a href="/" class="btn btn-primary">Home →</a>
+        <a href="/products/" class="btn btn-ghost">Products</a>
+      </div>
+    </div>
+    <div class="col" lang="de">
+      <h1>Seite nicht gefunden</h1>
+      <p>Diese Seite existiert nicht oder wurde verschoben.</p>
+      <div class="hero-cta">
+        <a href="/de/" class="btn btn-primary">Startseite →</a>
+        <a href="/de/produkte/" class="btn btn-ghost">Produkte</a>
+      </div>
+    </div>
   </div>
 </section>
 </body>

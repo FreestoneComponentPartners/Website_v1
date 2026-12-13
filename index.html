@@ -4,23 +4,22 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Freestone Component Partners | Cryogenic & LNG Plant Equipment, Europe</title>
-<meta name="description" content="European sales representation and consulting for cryogenic and LNG plant equipment — vacuum-insulated piping, gas separation and process skids. Based near Zürich.">
+<meta name="description" content="Four specialist cryogenic manufacturers represented in Europe: transfer lines, air separation units, process skids and stations. Offers from Switzerland." />
 <meta name="robots" content="index, follow" />
 <meta property="og:title" content="Freestone Component Partners | Cryogenic & LNG Plant Equipment, Europe">
-<meta property="og:description" content="European sales representation and consulting for cryogenic and LNG plant equipment.">
+<meta property="og:description" content="Four specialist cryogenic manufacturers represented in Europe: transfer lines, air separation units, process skids and stations. Offers from Switzerland.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.fcp.gmbh/">
 <meta property="og:image" content="https://www.fcp.gmbh/images/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="en">
-<meta property="og:locale:alternate" content="de">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://www.fcp.gmbh/" />
-<link rel="stylesheet" href="/css/styles.css?v=2026-08-20" />
+<link rel="stylesheet" href="/css/styles.css?v=f47409cee9" />
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
@@ -40,7 +39,9 @@
   "description": "European sales representation and consulting for cryogenic and LNG plant equipment, including vacuum-insulated piping, gas separation and liquefaction systems, and process skids.",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Zürich",
+    "streetAddress": "Hagackerstrasse 20",
+    "postalCode": "8427",
+    "addressLocality": "Freienstein",
     "addressRegion": "Zürich",
     "addressCountry": "CH"
   },
@@ -48,7 +49,7 @@
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "sales",
-    "url": "https://www.fcp.gmbh/services/",
+    "url": "https://www.fcp.gmbh/contact/",
     "areaServed": "Europe",
     "availableLanguage": ["German", "English"]
   },
@@ -61,8 +62,6 @@
     "Vacuum-insulated tanks",
     "Cryogenic storage tanks",
     "Cryogenic fluid transfer",
-    "Cryogenic valves",
-    "Liquid hydrogen valves",
     "Nitrogen purge panels",
     "Gas inerting and purge systems",
     "Process skids",
@@ -74,7 +73,7 @@
     "Heat exchangers",
     "LNG",
     "Liquid hydrogen",
-    "Hydrogen refueling infrastructure",
+    "Hydrogen refuelling infrastructure",
     "Industrial gases",
     "Rare gases",
     "Carbon fiber composites"
@@ -87,142 +86,287 @@
 <link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/" />
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- NAV -->
 <header class="nav" id="nav">
   <div class="nav-inner">
-    <a href="#home" class="nav-logo" aria-label="Freestone Component Partners home">
-      <img src="/images/FCP_Logo_white_2026.png" alt="Freestone Component Partners logo" />
+    <a href="/" class="nav-logo" aria-label="Freestone Component Partners home">
+      <picture><source type="image/webp" srcset="/images/opt/FCP_Logo_FCP-blue_white_2026-200.webp 200w, /images/opt/FCP_Logo_FCP-blue_white_2026-400.webp 400w" sizes="140px"><img src="/images/FCP_Logo_FCP-blue_white_2026.png" alt="Freestone Component Partners logo" width="2114" height="859" decoding="async" /></picture>
     </a>
-    <nav class="nav-links" id="navlinks">
-      <a href="#about">About</a>
-      <a href="/products/">Products</a>
-      <a href="/brands/">Brands &amp; Partners</a>
-      <a href="/services/">Partner with us</a>
-      <a href="/imprint/">Imprint</a>
-      <a data-link-k="mailMain" class="btn btn-primary nav-cta">Get in touch</a>
-      <div class="lang-switch" role="group" aria-label="Language"><a href="/de/" hreflang="de" lang="de" title="Diese Seite auf Deutsch">DE</a><span class="sep" aria-hidden="true">/</span><span class="cur" aria-current="true">EN</span></div>
+    <nav class="nav-links" id="navlinks" aria-label="Main">
+      <a href="/products">Products</a>
+      <a href="/projects">Projects</a>
+      <a href="/tools">Tools</a>
+      <a href="/brands">Manufacturers</a>
+      <a href="/contact" class="btn btn-primary nav-cta">Contact</a>
+      <div class="lang-switch" role="group" aria-label="Language"><a href="/de" hreflang="de" lang="de" title="Diese Seite auf Deutsch">DE</a><span class="sep" aria-hidden="true">/</span><span class="cur" aria-current="true">EN</span></div>
     </nav>
     <button class="nav-toggle" id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
   </div>
 </header>
 <div class="nav-scrim" id="navscrim" aria-hidden="true"></div>
 
-<!-- HERO (title treatment kept identical: white logo + same headline) -->
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="hero-tag">Unlock your sales potential in Europe</div>
-    <h1>Unlock access to proven <span class="glow">cryogenic</span> technology</h1>
-    <!--<p>Reach out now and learn about your sales potential in Europe.</p>-->
-    <div class="hero-cta">
-      <a data-link-k="mailMain" class="btn btn-primary">Reach out now →</a>
-      <a href="/products/" class="btn btn-ghost">Explore our products</a>
+<main id="main">
+<section class="hero hero-pro">
+  <div class="hero-slides">
+    <div class="hero-slide" style="--i:0"><picture><source type="image/webp" srcset="/images/opt/zhongtai_asu_hero-960-q90.webp 960w, /images/opt/zhongtai_asu_hero-1440-q90.webp 1440w, /images/opt/zhongtai_asu_hero-1920-q90.webp 1920w, /images/opt/zhongtai_asu_hero-2560-q90.webp 2560w, /images/opt/zhongtai_asu_hero-2880-q90.webp 2880w" sizes="100vw"><img src="/images/hero/zhongtai_asu_hero.jpg" alt="" style="object-position:50% 40%" loading="eager" fetchpriority="high" width="2880" height="1674" decoding="async" /></picture></div>
+    <div class="hero-slide" style="--i:1"><picture><source type="image/webp" srcset="/images/opt/zhongtai_plant_hero-960-q90.webp 960w, /images/opt/zhongtai_plant_hero-1440-q90.webp 1440w, /images/opt/zhongtai_plant_hero-1920-q90.webp 1920w, /images/opt/zhongtai_plant_hero-2560-q90.webp 2560w" sizes="100vw"><img src="/images/hero/zhongtai_plant_hero.jpg" alt="" style="object-position:50% 45%" width="2560" height="1848" loading="lazy" decoding="async" /></picture></div>
+  </div>
+  <div class="hero-captions">
+    <p class="hero-caption" style="--i:0"><span>Pictured</span> <a href="/products/air-separation-unit">Air separation unit (ASU)</a> · Zhongtai Cryogenics</p>
+    <p class="hero-caption" style="--i:1"><span>Pictured</span> <a href="/brands">Plant</a> · Zhongtai Cryogenics</p>
+  </div>
+  <div class="wrap hero-pro-inner">
+    <div class="hero-pro-text">
+      <h1>Cryogenic plant equipment for Europe</h1>
+      <p class="hero-sub">From vacuum-insulated transfer lines to complete air separation units: specified, developed further with the manufacturers, quoted and supported from Switzerland.</p>
+      <p class="hero-makers"><span>Representing</span> Holy Cryogenics · Zhongtai Cryogenics · DG Skid · Cryospain</p>
+    </div>
+    <form class="quote" action="/contact" method="get">
+      <h2 class="quote-title">What can we quote for you?</h2>
+      <p class="quote-lead">Two details, and your inquiry is on its way to the right manufacturer.</p>
+      <label class="quote-field">
+        <span>Product</span>
+        <select name="product">
+          <option value="">Not sure yet</option>
+          <optgroup label="Cryogenic transfer components"><option value="vi-pipe">Vacuum insulated pipe</option><option value="vi-hose">Vacuum insulated hose</option><option value="vi-valve-box">Vacuum insulated valve box</option><option value="vi-phase-separator">Vacuum insulated phase separator</option>
+          </optgroup>
+          <optgroup label="Gas separation &amp; process plants"><option value="asu">Air separation unit (ASU)</option><option value="bahx">Brazed aluminium heat exchanger (BAHX)</option><option value="cold-boxes">Cold boxes and packaged ASU units</option>
+          </optgroup>
+          <optgroup label="Storage, fuelling &amp; turnkey stations"><option value="skidded-lng-station">Skidded LNG station</option><option value="lh2-storage-tank">LH₂ storage tank</option><option value="plants-stations">Storage tanks &amp; fuelling stations</option><option value="gas-filling-plants">Industrial and medical gas filling plants</option>
+          </optgroup>
+          <optgroup label="Process skids &amp; automation"><option value="process-skids">Pre-assembled process skids</option>
+          </optgroup>
+          <option value="development">Custom solution / joint development</option>
+          <option value="other">Other</option>
+        </select>
+      </label>
+      <label class="quote-field">
+        <span>Medium</span>
+        <select name="medium">
+          <option value="">Not sure yet</option><option value="LEG">LEG · Liquid ethylene</option><option value="LNG">LNG · Liquefied natural gas</option><option value="LOX">LOX · Liquid oxygen</option><option value="LAr">LAr · Liquid argon</option><option value="LIN">LIN · Liquid nitrogen</option><option value="LH₂">LH₂ · Liquid hydrogen</option><option value="LHe">LHe · Liquid helium</option>
+          <option value="Other">Other</option>
+        </select>
+      </label>
+      <button type="submit" class="btn btn-primary quote-btn">Continue to inquiry<span aria-hidden="true">→</span></button>
+      <p class="quote-note">Answered personally, in German or English.</p>
+    </form>
+  </div>
+</section><section class="block" id="products">
+  <div class="wrap">
+    <div class="sec-head sec-head-row">
+      <div>
+        <h2>What we supply</h2>
+        <p class="muted">12 products in four categories, from the transfer line to the complete plant.</p>
+      </div>
+      <a class="more" href="/products">All products</a>
+    </div>
+    <div class="bento">
+      <article class="bento-tile bento-process">
+        <picture><source type="image/webp" srcset="/images/opt/product_zhongtai_asu-480.webp 480w, /images/opt/product_zhongtai_asu-800.webp 800w, /images/opt/product_zhongtai_asu-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 800px"><img src="/images/products/product_zhongtai_asu.png" alt="Air separation unit with cryogenic storage tanks and separation columns" width="1867" height="1085" loading="lazy" decoding="async" /></picture>
+        <div class="bento-body">
+          <h3><a href="/products#process">Gas separation &amp; process plants</a></h3>
+          <ul>
+            <li><a href="/products/air-separation-unit">Air separation unit (ASU)</a></li>
+            <li><a href="/products/brazed-aluminium-heat-exchanger">Brazed aluminium heat exchanger (BAHX)</a></li>
+            <li><a href="/products/cold-boxes">Cold boxes and packaged ASU units</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="bento-tile bento-storage">
+        <picture><source type="image/webp" srcset="/images/opt/product_cryospain_station-480.webp 480w, /images/opt/product_cryospain_station-572.webp 572w" sizes="(max-width: 900px) 100vw, 400px"><img src="/images/products/product_cryospain_station.png" alt="LNG and LCNG fuelling station with vertical storage tank" width="572" height="753" loading="lazy" decoding="async" /></picture>
+        <div class="bento-body">
+          <h3><a href="/products#storage">Storage, fuelling &amp; turnkey stations</a></h3>
+          <ul>
+            <li><a href="/products/skidded-lng-station">Skidded LNG station <em class="codev">Developed with FCP</em></a></li>
+            <li><a href="/products/lh2-storage-tank">LH₂ storage tank</a></li>
+            <li><a href="/products/plants-stations">Storage tanks &amp; fuelling stations</a></li>
+            <li><a href="/products/gas-filling-plants">Industrial and medical gas filling plants</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="bento-tile bento-transfer">
+        <picture><source type="image/webp" srcset="/images/opt/HL_Picture1-480.webp 480w, /images/opt/HL_Picture1-800.webp 800w, /images/opt/HL_Picture1-918.webp 918w" sizes="(max-width: 900px) 100vw, 400px"><img src="/images/HL_Picture1.png" alt="Vacuum insulated piping installed on site" width="918" height="590" loading="lazy" decoding="async" /></picture>
+        <div class="bento-body">
+          <h3><a href="/products#transfer">Cryogenic transfer components</a></h3>
+          <ul>
+            <li><a href="/products/vacuum-insulated-pipe">Vacuum insulated pipe</a></li>
+            <li><a href="/products/vacuum-insulated-hose">Vacuum insulated hose</a></li>
+            <li><a href="/products/vacuum-insulated-valve-box">Vacuum insulated valve box</a></li>
+            <li><a href="/products/vacuum-insulated-phase-separator">Vacuum insulated phase separator</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="bento-tile bento-skids">
+        <picture><source type="image/webp" srcset="/images/opt/product_dgskid_skid-480.webp 480w, /images/opt/product_dgskid_skid-800.webp 800w, /images/opt/product_dgskid_skid-924.webp 924w" sizes="(max-width: 900px) 100vw, 400px"><img src="/images/products/product_dgskid_skid.png" alt="Assembled and piped process skid" width="924" height="616" loading="lazy" decoding="async" /></picture>
+        <div class="bento-body">
+          <h3><a href="/products#skids">Process skids &amp; automation</a></h3>
+          <ul>
+            <li><a href="/products/process-skids">Pre-assembled process skids</a></li>
+          </ul>
+        </div>
+      </article>
     </div>
   </div>
-  <div class="scroll-hint"><span>Scroll</span><span class="line"></span></div>
+</section><section class="block alt" id="manufacturers">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Four manufacturers. One contact.</h2>
+      <p class="muted">Your project runs through one technical contact in Switzerland, in German or English. We coordinate specification, offer and documentation with the manufacturer.</p>
+    </div>
+    <div class="flow">
+      <p class="flow-label flow-label-makers">Manufacturers</p>
+      <div class="flow-logos">
+        <a href="/brands" class="logo-tile"><picture><source type="image/webp" srcset="/images/opt/HL_logo1-160.webp 160w, /images/opt/HL_logo1-320.webp 320w" sizes="160px"><img class="logo-holy" src="/images/HL_logo1.png" alt="Holy Cryogenics" width="1934" height="1273" loading="lazy" decoding="async" /></picture></a>
+        <a href="/brands" class="logo-tile"><picture><source type="image/webp" srcset="/images/opt/Z_logo-160.webp 160w, /images/opt/Z_logo-320.webp 320w" sizes="160px"><img class="logo-zhongtai" src="/images/Z_logo.png" alt="Zhongtai Cryogenics" width="556" height="449" loading="lazy" decoding="async" /></picture></a>
+        <a href="/brands" class="logo-tile"><picture><source type="image/webp" srcset="/images/opt/DGS_logo-160.webp 160w, /images/opt/DGS_logo-320.webp 320w" sizes="160px"><img class="logo-dgskid" src="/images/DGS_logo.png" alt="DG Skid" width="462" height="346" loading="lazy" decoding="async" /></picture></a>
+        <a href="/brands" class="logo-tile"><picture><source type="image/webp" srcset="/images/opt/cryospain_logo-160.webp 160w, /images/opt/cryospain_logo-320.webp 320w" sizes="160px"><img class="logo-cryospain" src="/images/cryospain_logo.png" alt="Cryospain" width="1564" height="310" loading="lazy" decoding="async" /></picture></a>
+      </div>
+      <div class="flow-link flow-in" aria-hidden="true">
+        <svg viewBox="0 0 80 400" preserveAspectRatio="none"><path d="M0,50 C44,50 36,200 80,200 M0,150 C40,150 40,200 80,200 M0,250 C40,250 40,200 80,200 M0,350 C44,350 36,200 80,200" /></svg>
+      </div>
+      <div class="flow-fcp">
+        <picture><source type="image/webp" srcset="/images/opt/FCP_Logo_white_2026-160.webp 160w, /images/opt/FCP_Logo_white_2026-320.webp 320w" sizes="150px"><img src="/images/FCP_Logo_white_2026.png" alt="Freestone Component Partners" class="flow-fcp-logo" width="2366" height="1334" loading="lazy" decoding="async" /></picture>
+        <ol><li>Specification</li><li>Offer</li><li>Joint development</li><li>Documentation</li><li>Aftermarket</li>
+        </ol>
+      </div>
+      <div class="flow-link flow-out" aria-hidden="true">
+        <svg viewBox="0 0 80 400" preserveAspectRatio="none"><path d="M0,200 L80,200" /></svg>
+      </div>
+      <div class="flow-you">
+        <p class="flow-label">Your plant</p>
+        <p class="flow-you-text">One technical contact from first inquiry to aftermarket.</p>
+        <a class="btn btn-primary" href="/contact">Request a quote</a>
+      </div>
+    </div>
+    <p class="section-link"><a class="more" href="/brands">About the manufacturers</a></p>
+  </div>
+</section>
+<section class="block eng-band" id="engineering">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Engineering and development</h2>
+      <p>Besides representing four manufacturers, we develop equipment together with them: FCP contributes the concept, the manufacturer builds the equipment, and we bring it to the European market.</p>
+    </div>
+    <ol class="eng-steps">
+      <li><span class="eng-by">01 · FCP</span><strong>Concept</strong><span>FCP works out the concept from the application.</span></li>
+      <li><span class="eng-by">02 · Manufacturer</span><strong>Build</strong><span>The manufacturer builds the equipment and tests it in its works.</span></li>
+      <li><span class="eng-by">03 · FCP</span><strong>Europe</strong><span>FCP brings it to the European market: offer, documentation, aftermarket.</span></li>
+    </ol>
+  </div>
+  <div class="wrap feature">
+    <a class="feature-img" href="/products/skidded-lng-station"><picture><source type="image/webp" srcset="/images/opt/product_lng_station_overview-480.webp 480w, /images/opt/product_lng_station_overview-794.webp 794w" sizes="(max-width: 900px) 100vw, 600px"><img src="/images/products/product_lng_station_overview.jpg" alt="Skidded LNG station with unloading trailer: storage tank in a container frame, blue process skid and control skid" width="794" height="478" loading="lazy" decoding="async" /></picture></a>
+    <div>
+      <p class="eyebrow">Developed with Cryospain</p><h3>Skidded LNG station</h3>
+      <div class="madeby">by Cryospain, developed together with FCP</div>
+      <p class="lead">Containerised LNG fuelling station for two trucks at once, warm or cold LNG, about 4,000 kg per day. Three factory-tested modules: storage tank, process skid and control skid.</p>
+      <dl class="keyfigs">
+        <div><dt>4,000 kg/day</dt><dd>warm LNG at 0 °C ambient and 2 barg tank pressure</dd></div>
+        <div><dt>2 fuelling points</dt><dd>two trucks at once, each warm or cold</dd></div>
+        <div><dt>100 kg/min</dt><dd>maximum flow per hose</dd></div>
+      </dl>
+      <div class="brand-links">
+        <a href="/products/skidded-lng-station" class="btn btn-primary">View details</a>
+        <a href="/projects/skidded-lng-station" class="btn btn-ghost">Development project</a>
+        <a href="/contact?product=skidded-lng-station" class="btn btn-ghost">Send inquiry</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="eng-more-label">Further reference</p>
+    <a class="eng-ref" href="/projects/lh2-supply-chain">
+      <span class="eng-ref-img no-photo" aria-hidden="true"><span>LH₂</span></span>
+      <span class="eng-ref-body">
+        <span class="status status-in-execution">In execution</span>
+        <strong>Consulting on an LH₂ supply chain</strong>
+        <span class="eng-ref-facts">Hydrogen · 2026</span>
+        <span class="eng-ref-sum">Technical consulting on the supply chain for liquid hydrogen: how LH₂ gets from liquefaction to the point of use.</span>
+        <span class="more">View project</span>
+      </span>
+    </a>
+    <a class="eng-ref" href="/projects/lh2-vent-line">
+      <span class="eng-ref-img no-photo" aria-hidden="true"><span>LH₂</span></span>
+      <span class="eng-ref-body">
+        <span class="status status-delivered">Delivered</span>
+        <strong>Detachable LH₂ vent line for a hydrogen application, Europe</strong>
+        <span class="eng-ref-facts">Hydrogen · Europe · 2026</span>
+        <span class="eng-ref-sum">Design and structural verification of a detachable vent line that safely discharges cold hydrogen from an LH₂ tank.</span>
+        <span class="more">View project</span>
+      </span>
+    </a>
+    <p class="eng-cta"><a class="btn btn-primary" href="/contact?product=development">Discuss a development</a></p>
+  </div>
 </section>
 
-<!-- MARKETS MARQUEE -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span class="marquee-item">LNG</span><span class="marquee-item">Liquid Hydrogen · LH₂</span><span class="marquee-item">Air Separation</span><span class="marquee-item">Hydrogen</span><span class="marquee-item">Olefins</span><span class="marquee-item">Rare Gases</span><span class="marquee-item">Vacuum-Insulated Transfer</span><span class="marquee-item">Process Skids</span>
-    <span class="marquee-item">LNG</span><span class="marquee-item">Liquid Hydrogen · LH₂</span><span class="marquee-item">Air Separation</span><span class="marquee-item">Hydrogen</span><span class="marquee-item">Olefins</span><span class="marquee-item">Rare Gases</span><span class="marquee-item">Vacuum-Insulated Transfer</span><span class="marquee-item">Process Skids</span>
-
-    <span class="marquee-item">LNG</span><span class="marquee-item">Liquid Hydrogen · LH₂</span><span class="marquee-item">Air Separation</span><span class="marquee-item">Hydrogen</span><span class="marquee-item">Olefins</span><span class="marquee-item">Rare Gases</span><span class="marquee-item">Vacuum-Insulated Transfer</span><span class="marquee-item">Process Skids</span>
-    <span class="marquee-item">LNG</span><span class="marquee-item">Liquid Hydrogen · LH₂</span><span class="marquee-item">Air Separation</span><span class="marquee-item">Hydrogen</span><span class="marquee-item">Olefins</span><span class="marquee-item">Rare Gases</span><span class="marquee-item">Vacuum-Insulated Transfer</span><span class="marquee-item">Process Skids</span>
+<section class="block" id="team">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <h2>About Freestone Component Partners</h2>
+        <p class="about-lead">We combine technical expertise with commercial know-how, sales experience and a broad customer base to help businesses expand their reach into the European market.</p>
+        <p class="about-actions"><a href="/contact" class="btn btn-primary">Send an inquiry</a></p>
+      </div>
+      <div class="team">
+  <div class="member">
+    <picture><source type="image/webp" srcset="/images/opt/picture1-208.webp 208w, /images/opt/picture1-312.webp 312w" sizes="104px"><img src="/images/picture1.png" alt="Peter Gerstl" width="812" height="928" loading="lazy" decoding="async" /></picture>
+    <div>
+      <h3>Peter Gerstl</h3>
+      <div class="member-title">Managing Director</div>
+      <p>Process Engineering &amp; Cryogenic Solutions</p>
+      <div class="member-links">
+        <a data-link-k="mailMain" class="btn-sm">Email</a>
+        <a href="https://www.linkedin.com/in/gerstl-peter/" target="_blank" rel="noopener" class="btn-sm">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+  <div class="member">
+    <picture><source type="image/webp" srcset="/images/opt/picture2-208.webp 208w, /images/opt/picture2-312.webp 312w" sizes="104px"><img src="/images/picture2.jpg" alt="Christoph Gerstl" width="1488" height="1488" loading="lazy" decoding="async" /></picture>
+    <div>
+      <h3>Christoph Gerstl</h3>
+      <div class="member-title">Co-Founder</div>
+      <p>Engineering Design &amp; Manufacturing Processes</p>
+      <div class="member-links">
+        <a data-link-k="mailMain" class="btn-sm">Email</a>
+        <a data-link-k="telCG" class="btn-sm js-n" data-k="t1">Phone</a>
+        <a href="https://www.linkedin.com/in/christoph-gerstl/" target="_blank" rel="noopener" class="btn-sm">LinkedIn</a>
+      </div>
+    </div>
   </div>
 </div>
 
-<!-- ABOUT -->
-<section class="block light" id="about">
-  <div class="wrap">
-    <div class="about-grid">
-      <div class="reveal">
-        <span class="kicker">01 — About</span>
-        <h2>About Freestone Component Partners</h2>
-        <p class="about-lead">We combine technical expertise with commercial know-how, sales experience and a broad customer base to help businesses expand their reach into the European market.</p>
-        <p class="about-body">Our team of professionals is dedicated to delivering smart, sustainable and cost-efficient solutions — acting as a specialist bridge between established manufacturers and the European industrial market.</p>
-        <div class="about-logo"><img src="/images/FCP_Logo_white_2026.png" alt="Freestone Component Partners" /></div>
-      </div>
-      <!-- =====================================================
-           TEAM: Um ein weiteres Mitglied hinzuzufügen,
-           einfach den nächsten .member-Block kopieren.
-           ===================================================== -->
-      <div class="team reveal">
-        <div class="member">
-          <img src="/images/picture1.png" alt="Managing Director" />
-          <div>
-            <h4 class="js-n" data-k="a1"></h4>
-            <div class="member-title">Managing Director</div>
-            <p>Process Engineering & Cryogenic Solutions</p>
-            <div class="member-links">
-              <a data-link-k="mailMain" class="btn-sm">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
-                Email
-              </a>
-              <a href="https://www.linkedin.com/in/gerstl-peter/" target="_blank" rel="noopener" class="btn-sm btn-li">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><circle cx="4" cy="4" r="2"/><rect x="2" y="9" width="4" height="12"/></svg>
-                LinkedIn
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="member">
-          <img src="/images/picture2.jpg" alt="Co-Founder" />
-          <div>
-            <h4 class="js-n" data-k="b2"></h4> <!-- TODO: replace with name -->
-            <div class="member-title">Co-Founder</div>
-            <p>Engineering Design & Manufacturing Processes</p>
-            <div class="member-links">
-              <a data-link-k="mailMain" class="btn-sm">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
-                Email
-              </a>
-              <a href="https://www.linkedin.com/in/christoph-gerstl/" target="_blank" rel="noopener" class="btn-sm btn-li">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><circle cx="4" cy="4" r="2"/><rect x="2" y="9" width="4" height="12"/></svg>
-                LinkedIn
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
   </div>
 </section>
-
-<!-- CTA -->
-<section class="cta" id="contact">
-  <div class="cta-inner reveal">
-    <span class="kicker" style="justify-content:center">Let's talk</span>
-    <h2 style="margin-top:20px">Ready to discuss your market potential?</h2>
-    <p>Get in touch with our team of sales experts.</p>
-    <div class="hero-cta">
-      <a data-link-k="mailMain" class="btn btn-primary">Reach out now →</a>
-      <a href="https://www.linkedin.com/company/freestone-component-partners/" target="_blank" rel="noopener" class="btn btn-ghost">Connect on LinkedIn</a>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
+</main>
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <img class="flogo" src="/images/FCP_Logo_white_2026.png" alt="Freestone Component Partners" />
-        <!--<p class="fdesc">Based in Zurich, Switzerland.</p>-->
+        <picture><source type="image/webp" srcset="/images/opt/FCP_Logo_white_2026-160.webp 160w, /images/opt/FCP_Logo_white_2026-320.webp 320w" sizes="150px"><img class="flogo" src="/images/FCP_Logo_white_2026.png" alt="Freestone Component Partners" width="2366" height="1334" loading="lazy" decoding="async" /></picture>
+        <address>
+          Freestone Component Partners GmbH<br />
+          Hagackerstrasse 20<br />
+          8427 Freienstein<br />
+          Switzerland
+        </address>
       </div>
       <div class="foot-col">
-        <h5>Navigate</h5>
-        <a href="#about">About</a>
-        <a href="/products/">Products</a>
-        <a href="/brands/">Brands &amp; Partners</a>
-        <a href="/services/">Partner with us</a>
+        <h2>Navigate</h2>
+        <a href="/products">Products</a>
+        <a href="/projects">Projects</a>
+        <a href="/tools">Tools</a>
+        <a href="/brands">Manufacturers</a>
+        <a href="/contact">About and contact</a>
       </div>
       <div class="foot-col">
-        <h5>Connect</h5>
+        <h2>Company</h2>
+        <a href="/services">For manufacturers</a>
+        <a href="/imprint">Imprint</a>
+      </div>
+      <div class="foot-col">
+        <h2>Contact</h2>
         <a data-link-k="mailMain" class="js-n" data-k="d4"></a>
         <a href="https://www.linkedin.com/company/freestone-component-partners/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="/imprint/">Imprint</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -232,137 +376,7 @@
   </div>
 </footer>
 
-<!-- SCRIPT -->
-<script>
-  // sticky nav background on scroll
-  const nav = document.getElementById('nav');
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 40);
-  });
-
-  // mobile menu: toggle, scrim, burger animation, scroll-lock
-  const toggle  = document.getElementById('toggle');
-  const links   = document.getElementById('navlinks');
-  const scrim   = document.getElementById('navscrim');
-
-  function setMenu(open) {
-    links.classList.toggle('open', open);
-    scrim.classList.toggle('open', open);
-    toggle.classList.toggle('open', open);
-    document.body.classList.toggle('menu-open', open);
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  }
-
-  toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
-  scrim.addEventListener('click', () => setMenu(false));
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-
-  // reveal on scroll
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: .15 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-</script>
-
-<script>
-  /* scrambled fragments */
-  const x9 = 'l';
-  const x2 = 'e';
-  const x14 = ' ';
-  const x0 = 'P';
-  const x7 = 't';
-  const x11 = 'G';
-  const x4 = 'r';
-  const x6 = 's';
-  const x1 = 'e';
-  const x13 = 'r';
-  const x10 = 'z';
-  const x5 = 'a';
-  const x3 = 'n';
-  const x8 = 'h';
-  const x12 = 'o';
-  const x15 = 'C';
-  const x16 = 'F';
-  const x17 = 'i';
-  const x18 = 'p';
-  const x19 = 'b';
-  const x20 = 'R';
-  const x21 = '@';
-  const x22 = 'f';
-  const x23 = 'c';
-  const x24 = '.';
-  const x25 = 'g';
-  const x26 = 'm';
-  const x27 = 'b';
-  const x28 = 'h';
-
-  /* assembly maps — correct order is ONLY here */
-  const map = {
-    a1: [x0, x1, x7, x2, x4, x14, x11, x2, x13, x6, x7, x9],
-    b2: [x15, x8, x4, x17, x6, x7, x12, x18, x8, x14, x11, x2, x13, x6, x7, x9],
-    c3: [x16, x4, x5, x3, x10, x14, x20, x5, x19, x2],
-    d4: [x6, x5, x9, x1, x6, x21, x22, x23, x18, x24, x25, x26, x27, x28],
-
-  };
-
-  function assemble(k) {
-    const seq = map[k];
-    if (!seq) return '';
-    return seq.join('');
-  }
-
-  document.querySelectorAll('.js-n').forEach(el => {
-    el.textContent = assemble(el.dataset.k);
-  });
-</script>
-
-<script>
-  /* link fragments */
-  const l0 = 'mailto:';
-  const l1 = 'sa';
-  const l2 = 'les';
-  const l3 = '@';
-  const l4 = 'fc';
-  const l5 = 'p.gm';
-  const l6 = 'bh';
-
-
-  const l8 = 'https://www.linkedin.com/in/';
-  const l10 = 't';
-  const l11 = 'g';
-  const l12 = 's';
-  const l13 = 'o';
-  const l14 = 'h';
-  const l15 = 'r';
-  const l16 = 'p';
-  const l17 = '-';
-  const l18 = 'e';
-  const l19 = 'c';
-  const l20 = 'l';
-  const l21 = 'i';
-
-  /* link assembly maps */
-  const linkMap = {
-    mailMain: [l0, l1, l2, l3, l4, l5, l6],
-    LinkedIn2: [l8, l19, l14, l15, l21, l12, l10, l13, l16, l14, l17, l11, l18, l15, l12, l10, l20],
-    LinkedIn1: [l8, l11, l18, l15, l12, l10, l20, l17, l16, l18, l10, l18, l15],
-  };
-
-  function assembleLink(k) {
-    const seq = linkMap[k];
-    if (!seq) return '';
-    return seq.join('');
-  }
-
-  document.querySelectorAll('[data-link-k]').forEach(el => {
-    const href = assembleLink(el.dataset.linkK);
-    if (!href) return;
-
-    el.setAttribute('href', href);
-  });
-</script>
-
+<script src="/js/site.js" defer></script>
 <script src="/js/lang.js" defer></script>
 
 </body>

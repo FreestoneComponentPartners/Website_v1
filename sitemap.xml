@@ -1,5 +1,3 @@
-
-Sitemap · XML
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
@@ -8,79 +6,329 @@ Sitemap · XML
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>1.0</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.fcp.gmbh/de/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>1.0</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.fcp.gmbh/products/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.fcp.gmbh/de/produkte/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>0.9</priority>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/projects/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/projekte/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/projects/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/projekte/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/projects/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/projekte/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/projects/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/tools/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/tools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/tools/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/tools/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/tools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/tools/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/tools/tank-insulation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/tools/tank-insulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/tools/tank-insulation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/tools/tank-insulation/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/tools/tank-insulation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/tools/tank-insulation/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/tools/tank-insulation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/tools/tank-insulation/" />
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.fcp.gmbh/brands/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/brands/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/marken/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/brands/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.fcp.gmbh/de/marken/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/brands/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/marken/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/brands/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/contact/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/contact/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/kontakt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/contact/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/kontakt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/contact/" />
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.fcp.gmbh/services/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/services/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/partnerschaft/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/services/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.fcp.gmbh/de/partnerschaft/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/services/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/partnerschaft/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/services/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.fcp.gmbh/imprint/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/imprint/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/impressum/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/imprint/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>0.3</priority>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://www.fcp.gmbh/de/impressum/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/imprint/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/impressum/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/imprint/" />
-    <lastmod>2026-09-09</lastmod>
-    <priority>0.3</priority>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/vacuum-insulated-pipe/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/vacuum-insulated-pipe/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/vacuum-insulated-pipe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/vacuum-insulated-pipe/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/vacuum-insulated-pipe/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/vacuum-insulated-pipe/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/vacuum-insulated-pipe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/vacuum-insulated-pipe/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/vacuum-insulated-hose/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/vacuum-insulated-hose/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/vacuum-insulated-hose/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/vacuum-insulated-hose/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/vacuum-insulated-hose/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/vacuum-insulated-hose/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/vacuum-insulated-hose/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/vacuum-insulated-hose/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/vacuum-insulated-valve-box/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/vacuum-insulated-valve-box/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/vacuum-insulated-valve-box/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/vacuum-insulated-valve-box/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/vacuum-insulated-valve-box/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/vacuum-insulated-valve-box/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/vacuum-insulated-valve-box/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/vacuum-insulated-valve-box/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/vacuum-insulated-phase-separator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/vacuum-insulated-phase-separator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/vacuum-insulated-phase-separator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/vacuum-insulated-phase-separator/" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/vacuum-insulated-phase-separator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/vacuum-insulated-phase-separator/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/vacuum-insulated-phase-separator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/vacuum-insulated-phase-separator/" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/air-separation-unit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/air-separation-unit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/air-separation-unit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/air-separation-unit/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/air-separation-unit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/air-separation-unit/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/air-separation-unit/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/air-separation-unit/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/brazed-aluminium-heat-exchanger/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/brazed-aluminium-heat-exchanger/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/brazed-aluminium-heat-exchanger/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/brazed-aluminium-heat-exchanger/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/brazed-aluminium-heat-exchanger/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/brazed-aluminium-heat-exchanger/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/brazed-aluminium-heat-exchanger/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/brazed-aluminium-heat-exchanger/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/cold-boxes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/cold-boxes/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/cold-boxes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/cold-boxes/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/cold-boxes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/cold-boxes/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/cold-boxes/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/cold-boxes/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/skidded-lng-station/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/skidded-lng-station/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/skidded-lng-station/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/skidded-lng-station/" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/skidded-lng-station/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/skidded-lng-station/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/skidded-lng-station/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/skidded-lng-station/" />
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/lh2-storage-tank/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/lh2-storage-tank/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/lh2-storage-tank/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/lh2-storage-tank/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/lh2-storage-tank/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/lh2-storage-tank/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/lh2-storage-tank/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/lh2-storage-tank/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/plants-stations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/plants-stations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/plants-stations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/plants-stations/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/plants-stations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/plants-stations/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/plants-stations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/plants-stations/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/gas-filling-plants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/gas-filling-plants/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/gas-filling-plants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/gas-filling-plants/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/gas-filling-plants/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/gas-filling-plants/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/gas-filling-plants/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/gas-filling-plants/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/products/process-skids/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/process-skids/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/process-skids/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/process-skids/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/produkte/process-skids/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/products/process-skids/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/produkte/process-skids/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/products/process-skids/" />
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/projects/skidded-lng-station/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/projects/skidded-lng-station/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/projekte/skidded-lng-station/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/projects/skidded-lng-station/" />
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/projekte/skidded-lng-station/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/projects/skidded-lng-station/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/projekte/skidded-lng-station/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/projects/skidded-lng-station/" />
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/projects/lh2-supply-chain/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/projects/lh2-supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/projekte/lh2-supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/projects/lh2-supply-chain/" />
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/projekte/lh2-supply-chain/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/projects/lh2-supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/projekte/lh2-supply-chain/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/projects/lh2-supply-chain/" />
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/projects/lh2-vent-line/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/projects/lh2-vent-line/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/projekte/lh2-vent-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/projects/lh2-vent-line/" />
+  </url>
+  <url>
+    <loc>https://www.fcp.gmbh/de/projekte/lh2-vent-line/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/projects/lh2-vent-line/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/projekte/lh2-vent-line/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/projects/lh2-vent-line/" />
   </url>
 </urlset>
