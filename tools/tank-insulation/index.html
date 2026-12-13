@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tank insulation comparison: vacuum vs mineral wool | Freestone Component Partners</title>
+<meta name="description" content="Compare a vacuum insulated and a mineral wool tank: heat inflow, boil-off and holding time for LNG, LIN and LH₂. Example values only." />
+<meta name="robots" content="index, follow" />
+<meta property="og:title" content="Tank insulation comparison: vacuum vs mineral wool | Freestone Component Partners">
+<meta property="og:description" content="Compare a vacuum insulated and a mineral wool tank: heat inflow, boil-off and holding time for LNG, LIN and LH₂. Example values only.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.fcp.gmbh/tools/tank-insulation/">
+<meta property="og:image" content="https://www.fcp.gmbh/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://www.fcp.gmbh/tools/tank-insulation/" />
+<link rel="stylesheet" href="/css/styles.css?v=f47409cee9" />
+<link rel="stylesheet" href="/css/tool-tank.css?v=2026-11-12" />
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-64.png" type="image/png" sizes="64x64">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.fcp.gmbh/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tools",
+      "item": "https://www.fcp.gmbh/tools/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Tank insulation comparison",
+      "item": "https://www.fcp.gmbh/tools/tank-insulation/"
+    }
+  ]
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://www.fcp.gmbh/tools/tank-insulation/" />
+<link rel="alternate" hreflang="de" href="https://www.fcp.gmbh/de/tools/tank-insulation/" />
+<link rel="alternate" hreflang="x-default" href="https://www.fcp.gmbh/tools/tank-insulation/" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo" aria-label="Freestone Component Partners home">
+      <picture><source type="image/webp" srcset="/images/opt/FCP_Logo_FCP-blue_white_2026-200.webp 200w, /images/opt/FCP_Logo_FCP-blue_white_2026-400.webp 400w" sizes="140px"><img src="/images/FCP_Logo_FCP-blue_white_2026.png" alt="Freestone Component Partners logo" width="2114" height="859" decoding="async" /></picture>
+    </a>
+    <nav class="nav-links" id="navlinks" aria-label="Main">
+      <a href="/products/">Products</a>
+      <a href="/projects/">Projects</a>
+      <a href="/tools/" aria-current="page">Tools</a>
+      <a href="/brands/">Manufacturers</a>
+      <a href="/contact/" class="btn btn-primary nav-cta">Contact</a>
+      <div class="lang-switch" role="group" aria-label="Language"><a href="/de/tools/tank-insulation/" hreflang="de" lang="de" title="Diese Seite auf Deutsch">DE</a><span class="sep" aria-hidden="true">/</span><span class="cur" aria-current="true">EN</span></div>
+    </nav>
+    <button class="nav-toggle" id="toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="nav-scrim" id="navscrim" aria-hidden="true"></div>
+
+<main id="main">
+<section class="page-head">
+  <div class="wrap">
+    <p class="back"><a href="/tools/">← All tools</a></p>
+    <h1>How much heat gets into a cryogenic tank?</h1>
+    <p class="page-lead">The same tank twice: once vacuum insulated, once wrapped in mineral wool. Change the tank and see how heat inflow, boil-off and holding time respond.</p>
+  </div>
+</section>
+
+<section class="block alt">
+  <div class="wrap tool tool-tank">
+    <p class="demo"><strong>This tool is for demonstration only.</strong> All figures on this page derive from a simplified model with assumed values. They are neither measured values nor performance data for a product, nor do they represent engineering results specific to the input data.</p>
+  <section class="controls" aria-label="Tank settings">
+    <div class="row">
+      <div class="field">
+        <span class="lab">Stored liquid</span>
+        <div class="seg" role="radiogroup" aria-label="Stored liquid">
+          <input type="radio" name="medium" id="m-lng" value="lng" checked><label for="m-lng">LNG</label>
+          <input type="radio" name="medium" id="m-lin" value="lin"><label for="m-lin">LIN</label>
+          <input type="radio" name="medium" id="m-lh2" value="lh2"><label for="m-lh2">LH₂</label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="vol">Tank volume <output id="o-vol"></output></label>
+        <input type="range" id="vol" min="5" max="100" step="5" value="20">
+      </div>
+      <div class="field">
+        <label for="wool">Mineral wool thickness <output id="o-wool"></output></label>
+        <input type="range" id="wool" min="100" max="500" step="50" value="300">
+      </div>
+    </div>
+    <details class="extra" id="more">
+      <summary>More settings</summary>
+      <div class="row">
+        <div class="field">
+          <label for="fill">Fill level at start <output id="o-fill"></output></label>
+          <input type="range" id="fill" min="50" max="95" step="5" value="85">
+        </div>
+        <div class="field">
+          <label for="tamb">Ambient temperature <output id="o-tamb"></output></label>
+          <input type="range" id="tamb" min="-10" max="40" step="5" value="20">
+        </div>
+        <div class="field">
+          <label for="p1">Pressure after filling <output id="o-p1"></output></label>
+          <input type="range" id="p1" min="0" max="3" step="0.5" value="1">
+        </div>
+        <div class="field">
+          <label for="p2">Relief valve set pressure <output id="o-p2"></output></label>
+          <input type="range" id="p2" min="2" max="16" step="0.5" value="8">
+        </div>
+        <div class="field">
+          <label for="lam">Mineral wool conductivity <output id="o-lam"></output></label>
+          <input type="range" id="lam" min="0.025" max="0.06" step="0.005" value="0.035">
+        </div>
+        <div class="field">
+          <label for="vac">Vacuum insulation type</label>
+          <select id="vac">
+            <option value="perlite">Vacuum + perlite powder</option>
+            <option value="mli">Vacuum + multilayer foil (MLI)</option>
+          </select>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <section class="tanks">
+    <article class="tank">
+      <div><h2>Vacuum insulated <span class="eg">Example values</span></h2><p class="kind" id="kind-vac"></p></div>
+      <figure><div id="sk-vac"></div></figure>
+      <div class="kpis">
+        <div class="kpi big"><span class="k">Holding time</span><span class="v" id="hold-vac"></span><span class="s" id="holds-vac"></span></div>
+        <div class="kpi"><span class="k">Heat inflow</span><span class="v" id="q-vac"></span><span class="s">whole tank</span></div>
+        <div class="kpi"><span class="k">Boil-off</span><span class="v" id="bo-vac"></span><span class="s" id="bos-vac"></span></div>
+      </div>
+      <p class="note" id="note-vac"></p>
+    </article>
+    <article class="tank">
+      <div><h2>Mineral wool insulated <span class="eg">Example values</span></h2><p class="kind" id="kind-wool"></p></div>
+      <figure><div id="sk-wool"></div></figure>
+      <div class="kpis">
+        <div class="kpi big"><span class="k">Holding time</span><span class="v" id="hold-wool"></span><span class="s" id="holds-wool"></span></div>
+        <div class="kpi"><span class="k">Heat inflow</span><span class="v" id="q-wool"></span><span class="s">whole tank</span></div>
+        <div class="kpi"><span class="k">Boil-off</span><span class="v" id="bo-wool"></span><span class="s" id="bos-wool"></span></div>
+      </div>
+      <p class="note" id="note-wool"></p>
+    </article>
+  </section>
+
+  <section class="compare">
+    <h2>Holding time side by side <span class="eg">Example values</span></h2>
+    <div class="bars">
+      <span class="name">Vacuum</span><div class="bar"><i id="bar-vac"></i><b id="barv-vac"></b></div>
+      <span class="name">Mineral wool</span><div class="bar wool"><i id="bar-wool"></i><b id="barv-wool"></b></div>
+    </div>
+    <p class="takeaway" id="takeaway"></p>
+    <p class="note">Holding time is how long the closed tank can stand unused before the pressure reaches the relief valve setting. Boil-off is the loss when the tank vents at atmospheric pressure instead. Both tanks are drawn at the same scale, and arrow thickness is proportional to heat flow per m². Heat enters over the whole surface; arrows are drawn on one side only.</p>
+  </section>
+
+  <details class="calc" open>
+    <summary>Calculation and assumptions</summary>
+    <div class="body">
+      <ul>
+        <li><strong>Geometry:</strong> vertical cylinder with <code>H = 3·D</code> and <code>V = π/4·D²·H</code>. The heads are treated as flat plates for heat transfer.</li>
+        <li><strong>Insulation:</strong> steady-state conduction. Cylinder: <code>Q = ΔT / [ ln(D_o/D) / (2π·k·H) + 1/(h·π·D_o·H) ]</code>. Each end: <code>Q = ΔT / [ s/(k·A_m) + 1/(h·A_o) ]</code>. Outer surface coefficient <code>h = 8 W/m²K</code> for the mineral wool tank; neglected for the vacuum tank.</li>
+        <li><strong>Temperature difference:</strong> <code>ΔT = T_ambient − T_boil</code> at 1.013 bar.</li>
+        <li><strong>Insulation values:</strong> vacuum + perlite <code>k = 1.5 mW/mK</code> over a 200 mm gap; vacuum + MLI <code>k = 0.1 mW/mK</code> over 50 mm; mineral wool as set above. These are typical literature values and must be replaced by manufacturer test data before publication.</li>
+        <li><strong>Supports and pipework:</strong> fixed allowance of 30 % of the perlite-vacuum shell heat leak, added to both tanks.</li>
+        <li><strong>Boil-off:</strong> <code>ṁ = Q / Δh_v</code> at 1.013 bar, as a share of the liquid at the start fill level.</li>
+        <li><strong>Holding time:</strong> <code>t = [U(p₂) − U(p₁)] / Q</code> for a closed tank at constant volume with liquid and vapour in equilibrium. Real tanks stratify, so real holding times are shorter. The heat capacity of the steel is ignored.</li>
+        <li><strong>Fluid data:</strong> saturation properties from CoolProp 8.0 (methane for LNG, nitrogen, parahydrogen), interpolated in 0.5 bar steps.</li>
+      </ul>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>Quantity</th><th class="n">Vacuum</th><th class="n">Mineral wool</th></tr></thead>
+          <tbody id="calc-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </details>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <picture><source type="image/webp" srcset="/images/opt/FCP_Logo_white_2026-160.webp 160w, /images/opt/FCP_Logo_white_2026-320.webp 320w" sizes="150px"><img class="flogo" src="/images/FCP_Logo_white_2026.png" alt="Freestone Component Partners" width="2366" height="1334" loading="lazy" decoding="async" /></picture>
+        <address>
+          Freestone Component Partners GmbH<br />
+          Hagackerstrasse 20<br />
+          8427 Freienstein<br />
+          Switzerland
+        </address>
+      </div>
+      <div class="foot-col">
+        <h2>Navigate</h2>
+        <a href="/products/">Products</a>
+        <a href="/projects/">Projects</a>
+        <a href="/tools/">Tools</a>
+        <a href="/brands/">Manufacturers</a>
+        <a href="/contact/">About and contact</a>
+      </div>
+      <div class="foot-col">
+        <h2>Company</h2>
+        <a href="/services/">For manufacturers</a>
+        <a href="/imprint/">Imprint</a>
+      </div>
+      <div class="foot-col">
+        <h2>Contact</h2>
+        <a data-link-k="mailMain" class="js-n" data-k="d4"></a>
+        <a href="https://www.linkedin.com/company/freestone-component-partners/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Freestone Component Partners GmbH. All rights reserved.</span>
+      <span>fcp.gmbh</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/tools/tank-props.js" defer></script>
+<script src="/js/tools/tank-insulation.js" defer></script>
+<script src="/js/site.js" defer></script>
+<script src="/js/lang.js" defer></script>
+
+</body>
+</html>
